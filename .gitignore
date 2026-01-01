@@ -1,0 +1,22 @@
+# Uploads folder (user-generated content)
+uploads/*
+!uploads/.gitkeep
+
+# Configuration files with sensitive data
+includes/config.php
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
+
